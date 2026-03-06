@@ -1,0 +1,13 @@
+{
+  "name": "ti-scoreboard-backend",
+  "version": "0.1.0",
+  "description": "Go backend for TI Scoreboard",
+  "type": "module",
+  "scripts": {
+    "dev": "go run main.go",
+    "build": "go build -o scoreboard-backend main.go"
+  },
+  "dependencies": {
+    "pg": "^8.11.0"
+  }
+}

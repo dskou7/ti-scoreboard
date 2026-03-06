@@ -1,0 +1,7 @@
+# Go backend dependencies
+go.sum
+go.mod
+
+# Build output
+scoreboard-backend
+*.exe
